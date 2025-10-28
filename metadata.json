@@ -1,0 +1,5 @@
+{
+  "name": "QSV Calibration Suite",
+  "description": "An AI-powered microsite showcasing a unified platform for satellite design, verification, and in-orbit adaptation, featuring an interactive Gemini-powered design sandbox.",
+  "requestFramePermissions": []
+}
